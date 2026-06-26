@@ -1,0 +1,18 @@
+# Large dataset and index files
+candidates.jsonl
+candidates_index.faiss
+candidates_metadata.pkl
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
